@@ -2,7 +2,7 @@
 
 # Dependency Graph
 
-Run `nx dep-graph` to launch a website to examine a Dependency Graph of all dependencies in the repo across all of its apps 
+Run `nx dep-graph` to launch a website to examine a Dependency Graph of the dependencies in the repo between its apps 
 (squares) and libraries (circles). The arrow designates what one thing depends on (points too).
 
 > Libs should not depend on apps. It's potential to grow into a circular dependency. Therefore, in this graph, an arrow from a circle, pointing too a square, is a potential problem.
