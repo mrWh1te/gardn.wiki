@@ -7,4 +7,4 @@ Run `nx dep-graph` to launch a website to examine a Dependency Graph of all depe
 
 > Libs should not depend on apps. It's potential to grow into a circular dependency. Therefore, in this graph, an arrow from a circle, pointing too a square, is a potential problem.
 
-The circle between libraries data and plant-helpers is on the radar for potential circular dependency issues, but it's too early to act on.
+The circle between libraries `data` and `plant-helpers` is on the radar for potential circular dependency issues, but it's too early to act on.
